@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "project_id": "ce63414465487e6167e517d3cabb2d9d",
+  "current_workflow": null,
+  "current_phase": null,
+  "session_start": "2026-06-23T15:54:42Z",
+  "decisions": [
+    {
+      "phase": "design_review_ceremony",
+      "decision": "Design review completed for: Création d'un addon (plugin) DatoCMS permettant d'exporter l",
+      "rationale": "## Synthèse — Design Review (Export/Import DatoCMS)\n\n⚠️ **Limite de la cérémonie** : 2 des 3 providers (codex, gemini) étaient indisponibles (CLI absents du PATH). La synthèse repose sur **une seule s",
+      "date": "2026-06-23",
+      "commit": "none"
+    }
+  ],
+  "blockers": [],
+  "context": {
+    "discover": null,
+    "define": null,
+    "develop": null,
+    "deliver": null
+  },
+  "metrics": {
+    "phases_completed": 0,
+    "total_execution_time_minutes": 0,
+    "provider_usage": {
+      "codex": 0,
+      "gemini": 0,
+      "perplexity": 0,
+      "claude": 0
+    }
+  }
+}
